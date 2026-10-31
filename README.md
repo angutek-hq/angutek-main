@@ -3,7 +3,6 @@
 Public corporate website for **ANGUTEK™** (`https://angutek.com`).
 
 **Organisation (intended):** [angutek-hq](https://github.com/angutek-hq)  
-**Legal entity:** ABDULLAH TRADING – F.Z.C  
 **Tagline:** Adapt. Endure. Evolve.  
 **Public contact:** admin@angutek.com
 
