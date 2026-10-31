@@ -337,7 +337,8 @@ main {
   gap: 0.65rem;
 }
 
-.eco-card h2 {
+.eco-card h2,
+.eco-card h3 {
   margin: 0;
   font-size: 1.2rem;
   color: var(--navy);
