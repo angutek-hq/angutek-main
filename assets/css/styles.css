@@ -276,10 +276,12 @@ main {
 
 /* Cards / pillars */
 .pillars {
+  list-style: none;
+  margin: 2rem 0 0;
+  padding: 0;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 1rem;
-  margin: 2rem 0 0;
 }
 
 .pillar {
@@ -550,4 +552,30 @@ main {
   .header-inner { flex-direction: column; align-items: flex-start; }
   .site-nav ul { gap: 0.1rem; }
   .site-nav a { padding: 0.4rem 0.55rem; font-size: 0.88rem; }
+}
+
+
+/* Spacing utilities (replaces former inline styles; CSP style-src 'self') */
+.mt-1 { margin-top: 1.25rem; }
+.mt-1b { margin-top: 1.5rem; }
+.mt-2 { margin-top: 2rem; }
+.mt-eco { margin-top: 1.75rem; }
+.mt-block { margin: 1.25rem 0 0; }
+.contact-box-wide { max-width: 40rem; }
+.inquiry-list {
+  margin: 0.35rem 0 0;
+  padding-left: 1.15rem;
+  color: var(--muted);
+  font-size: 0.98rem;
+}
+.sr-org {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
